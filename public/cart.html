@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart & Checkout — Atelier Goods</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">A</span>
+        <span>Atelier Goods</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/" class="nav-link">Catalog</a>
+        <a href="/orders" class="nav-link">Orders</a>
+        <a href="/account" class="nav-link" id="nav-account-link">Sign in</a>
+        <a href="/cart" class="cart-pill">
+          <span>Cart</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-section">
+    <h1 class="page-title">Shopping Cart</h1>
+    <p class="page-subtitle">Review your selected objects and complete shipping details to place an order.</p>
+
+    <div id="cart-root">
+      <p>Loading your shopping cart...</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Atelier Goods.</span>
+      <a href="/">Continue Shopping</a>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "atelier-commerce",
+  "version": "1.0.0",
+  "description": "Basic full-stack e-commerce site with Express.js, SQLite, and vanilla HTML/CSS/JS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1"
+  }
+}
